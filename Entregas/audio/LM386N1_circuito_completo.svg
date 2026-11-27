@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1550" viewBox="0 0 2000 1550">
+<rect x="0" y="0" width="2000" height="1550" rx="0" style="fill:#f4f7fb;stroke:none;stroke-width:2"/>
+<text x="55" y="65" style="font-family:Arial;font-size:42px;fill:#152b42;font-weight:bold;text-anchor:start">LM386N-1 • circuito completo para o SensoPianoV2</text>
+<text x="55" y="112" style="font-family:Arial;font-size:27px;fill:#152b42;font-weight:normal;text-anchor:start">Todos os 8 pinos desenhados • fonte externa regulada de 5 V • alto-falante de 8 Ω</text>
+<rect x="40" y="145" width="1920" height="1040" rx="12" style="fill:#fff;stroke:none;stroke-width:2"/>
+<text x="1010" y="190" style="font-family:Arial;font-size:25px;fill:#152b42;font-weight:bold;text-anchor:start">ALIMENTAÇÃO EXTERNA</text>
+<polygon points="1120.0,232.0 1830.0,232.0 1830.0,228.0 1120.0,228.0" fill="#c43737"/>
+<polygon points="1828.0,230.0 1828.0,720.0 1832.0,720.0 1832.0,230.0" fill="#c43737"/>
+<polygon points="1830.0,718.0 1100.0,718.0 1100.0,722.0 1830.0,722.0" fill="#c43737"/>
+<text x="1130" y="222" style="font-family:Arial;font-size:27px;fill:#c43737;font-weight:bold;text-anchor:start">+5 V</text>
+<text x="1035" y="302" style="font-family:Arial;font-size:22px;fill:#152b42;font-weight:normal;text-anchor:start">Negativo da fonte</text>
+<polygon points="1248.0,313.0 1248.0,350.0 1252.0,350.0 1252.0,313.0" fill="#28465b"/>
+<polygon points="1248.0,350.0 1248.0,365.0 1252.0,365.0 1252.0,350.0" fill="#28465b"/>
+<polygon points="1230.0,367.0 1270.0,367.0 1270.0,363.0 1230.0,363.0" fill="#28465b"/>
+<polygon points="1237.0,377.0 1263.0,377.0 1263.0,373.0 1237.0,373.0" fill="#28465b"/>
+<polygon points="1244.0,387.0 1256.0,387.0 1256.0,383.0 1244.0,383.0" fill="#28465b"/>
+<text x="1250" y="414" style="font-family:Arial;font-size:19px;fill:#152b42;font-weight:normal;text-anchor:middle">GND</text>
+<circle cx="1500" cy="230" r="6" style="fill:#c43737"/>
+<polygon points="1498.0,230.0 1498.0,296.0 1502.0,296.0 1502.0,230.0" fill="#28465b"/>
+<polygon points="1475.0,298.0 1525.0,298.0 1525.0,294.0 1475.0,294.0" fill="#28465b"/>
+<polygon points="1475.0,316.0 1525.0,316.0 1525.0,312.0 1475.0,312.0" fill="#28465b"/>
+<polygon points="1498.0,314.0 1498.0,380.0 1502.0,380.0 1502.0,314.0" fill="#28465b"/>
+<text x="1537" y="313.0" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">C4 • 100 nF</text>
+<polygon points="1498.0,380.0 1498.0,395.0 1502.0,395.0 1502.0,380.0" fill="#28465b"/>
+<polygon points="1480.0,397.0 1520.0,397.0 1520.0,393.0 1480.0,393.0" fill="#28465b"/>
+<polygon points="1487.0,407.0 1513.0,407.0 1513.0,403.0 1487.0,403.0" fill="#28465b"/>
+<polygon points="1494.0,417.0 1506.0,417.0 1506.0,413.0 1494.0,413.0" fill="#28465b"/>
+<text x="1500" y="444" style="font-family:Arial;font-size:19px;fill:#152b42;font-weight:normal;text-anchor:middle">GND</text>
+<circle cx="1730" cy="230" r="6" style="fill:#c43737"/>
+<polygon points="1728.0,230.0 1728.0,296.0 1732.0,296.0 1732.0,230.0" fill="#28465b"/>
+<polygon points="1705.0,298.0 1755.0,298.0 1755.0,294.0 1705.0,294.0" fill="#28465b"/>
+<polygon points="1705.0,316.0 1755.0,316.0 1755.0,312.0 1705.0,312.0" fill="#28465b"/>
+<polygon points="1728.0,314.0 1728.0,380.0 1732.0,380.0 1732.0,314.0" fill="#28465b"/>
+<text x="1767" y="313.0" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">C5 • 100 µF</text>
+<text x="1687" y="293.0" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:start">+</text>
+<text x="1687" y="330.0" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:start">−</text>
+<polygon points="1728.0,380.0 1728.0,395.0 1732.0,395.0 1732.0,380.0" fill="#28465b"/>
+<polygon points="1710.0,397.0 1750.0,397.0 1750.0,393.0 1710.0,393.0" fill="#28465b"/>
+<polygon points="1717.0,407.0 1743.0,407.0 1743.0,403.0 1717.0,403.0" fill="#28465b"/>
+<polygon points="1724.0,417.0 1736.0,417.0 1736.0,413.0 1724.0,413.0" fill="#28465b"/>
+<text x="1730" y="444" style="font-family:Arial;font-size:19px;fill:#152b42;font-weight:normal;text-anchor:middle">GND</text>
+<text x="1440" y="468" style="font-family:Arial;font-size:22px;fill:#152b42;font-weight:normal;text-anchor:start">C4 e C5: próximos do CI.</text>
+<rect x="800" y="465" width="300" height="420" rx="12" style="fill:#25354b;stroke:#25354b;stroke-width:2"/>
+<path d="M 923 465 A 27 27 0 0 0 977 465" style="fill:#fff;stroke:#fff;stroke-width:2"/>
+<text x="950" y="587" style="font-family:Arial;font-size:33px;fill:#fff;font-weight:bold;text-anchor:middle">LM386N-1</text>
+<text x="950" y="634" style="font-family:Arial;font-size:20px;fill:#dee8f3;font-weight:normal;text-anchor:middle">VISTA DE CIMA</text>
+<text x="950" y="679" style="font-family:Arial;font-size:23px;fill:#fff;font-weight:normal;text-anchor:middle">Meia-lua ↑</text>
+<polygon points="760.0,524.0 800.0,524.0 800.0,516.0 760.0,516.0" fill="#7d8b9b"/>
+<polygon points="1100.0,524.0 1140.0,524.0 1140.0,516.0 1100.0,516.0" fill="#7d8b9b"/>
+<text x="821" y="529" style="font-family:Arial;font-size:29px;fill:#fff;font-weight:bold;text-anchor:start">1</text>
+<text x="1076" y="529" style="font-family:Arial;font-size:29px;fill:#fff;font-weight:bold;text-anchor:end">8</text>
+<polygon points="760.0,624.0 800.0,624.0 800.0,616.0 760.0,616.0" fill="#7d8b9b"/>
+<polygon points="1100.0,624.0 1140.0,624.0 1140.0,616.0 1100.0,616.0" fill="#7d8b9b"/>
+<text x="821" y="629" style="font-family:Arial;font-size:29px;fill:#fff;font-weight:bold;text-anchor:start">2</text>
+<text x="1076" y="629" style="font-family:Arial;font-size:29px;fill:#fff;font-weight:bold;text-anchor:end">7</text>
+<polygon points="760.0,724.0 800.0,724.0 800.0,716.0 760.0,716.0" fill="#7d8b9b"/>
+<polygon points="1100.0,724.0 1140.0,724.0 1140.0,716.0 1100.0,716.0" fill="#7d8b9b"/>
+<text x="821" y="729" style="font-family:Arial;font-size:29px;fill:#fff;font-weight:bold;text-anchor:start">3</text>
+<text x="1076" y="729" style="font-family:Arial;font-size:29px;fill:#fff;font-weight:bold;text-anchor:end">6</text>
+<polygon points="760.0,824.0 800.0,824.0 800.0,816.0 760.0,816.0" fill="#7d8b9b"/>
+<polygon points="1100.0,824.0 1140.0,824.0 1140.0,816.0 1100.0,816.0" fill="#7d8b9b"/>
+<text x="821" y="829" style="font-family:Arial;font-size:29px;fill:#fff;font-weight:bold;text-anchor:start">4</text>
+<text x="1076" y="829" style="font-family:Arial;font-size:29px;fill:#fff;font-weight:bold;text-anchor:end">5</text>
+<polygon points="760.0,518.0 680.0,518.0 680.0,522.0 760.0,522.0" fill="#28465b"/>
+<text x="655" y="493" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:end">1: sem ligação</text>
+<text x="655" y="525" style="font-family:Arial;font-size:20px;fill:#152b42;font-weight:normal;text-anchor:end">Ganho fixo = 20</text>
+<polygon points="1140.0,522.0 1220.0,522.0 1220.0,518.0 1140.0,518.0" fill="#28465b"/>
+<text x="1240" y="528" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:start">8: sem ligação</text>
+<polygon points="760.0,618.0 710.0,618.0 710.0,622.0 760.0,622.0" fill="#28465b"/>
+<polygon points="708.0,620.0 708.0,641.0 712.0,641.0 712.0,620.0" fill="#28465b"/>
+<polygon points="708.0,641.0 708.0,656.0 712.0,656.0 712.0,641.0" fill="#28465b"/>
+<polygon points="690.0,658.0 730.0,658.0 730.0,654.0 690.0,654.0" fill="#28465b"/>
+<polygon points="697.0,668.0 723.0,668.0 723.0,664.0 697.0,664.0" fill="#28465b"/>
+<polygon points="704.0,678.0 716.0,678.0 716.0,674.0 704.0,674.0" fill="#28465b"/>
+<text x="710" y="705" style="font-family:Arial;font-size:19px;fill:#152b42;font-weight:normal;text-anchor:middle">GND</text>
+<text x="683" y="607" style="font-family:Arial;font-size:21px;fill:#152b42;font-weight:normal;text-anchor:end">2: entrada −</text>
+<polygon points="75.0,722.0 210.0,722.0 210.0,718.0 75.0,718.0" fill="#17845e"/>
+<text x="75" y="624" style="font-family:Arial;font-size:25px;fill:#152b42;font-weight:bold;text-anchor:start">FPGA DE0-CV</text>
+<text x="75" y="660" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">JP1 • pino físico 31</text>
+<polygon points="210.0,722.0 230.0,722.0 230.0,718.0 210.0,718.0" fill="#28465b"/>
+<rect x="230" y="706" width="130" height="28" rx="3" style="fill:#f4e8ce;stroke:#28465b;stroke-width:2"/>
+<polygon points="360.0,722.0 380.0,722.0 380.0,718.0 360.0,718.0" fill="#28465b"/>
+<text x="295.0" y="688" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:middle">R1 • 47 kΩ</text>
+<polygon points="380.0,722.0 440.0,722.0 440.0,718.0 380.0,718.0" fill="#17845e"/>
+<circle cx="440" cy="720" r="6" style="fill:#17845e"/>
+<polygon points="440.0,722.0 540.0,722.0 540.0,718.0 440.0,718.0" fill="#17845e"/>
+<polygon points="540.0,722.0 605.0,722.0 605.0,718.0 540.0,718.0" fill="#28465b"/>
+<polygon points="603.0,695.0 603.0,745.0 607.0,745.0 607.0,695.0" fill="#28465b"/>
+<polygon points="623.0,695.0 623.0,745.0 627.0,745.0 627.0,695.0" fill="#28465b"/>
+<polygon points="625.0,722.0 690.0,722.0 690.0,718.0 625.0,718.0" fill="#28465b"/>
+<text x="615.0" y="672" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:middle">C1 • 100 nF</text>
+<polygon points="690.0,722.0 760.0,722.0 760.0,718.0 690.0,718.0" fill="#17845e"/>
+<text x="710" y="765" style="font-family:Arial;font-size:20px;fill:#152b42;font-weight:normal;text-anchor:end">3: entrada +</text>
+<polygon points="438.0,720.0 438.0,800.0 442.0,800.0 442.0,720.0" fill="#28465b"/>
+<polygon points="438.0,800.0 438.0,818.0 442.0,818.0 442.0,800.0" fill="#28465b"/>
+<rect x="426" y="818" width="28" height="54" rx="3" style="fill:#f4e8ce;stroke:#28465b;stroke-width:2"/>
+<polygon points="438.0,872.0 438.0,890.0 442.0,890.0 442.0,872.0" fill="#28465b"/>
+<text x="466" y="853.0" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">R2 • 1 kΩ</text>
+<polygon points="438.0,890.0 438.0,962.0 442.0,962.0 442.0,890.0" fill="#28465b"/>
+<polygon points="438.0,962.0 438.0,977.0 442.0,977.0 442.0,962.0" fill="#28465b"/>
+<polygon points="420.0,979.0 460.0,979.0 460.0,975.0 420.0,975.0" fill="#28465b"/>
+<polygon points="427.0,989.0 453.0,989.0 453.0,985.0 427.0,985.0" fill="#28465b"/>
+<polygon points="434.0,999.0 446.0,999.0 446.0,995.0 434.0,995.0" fill="#28465b"/>
+<text x="440" y="1026" style="font-family:Arial;font-size:19px;fill:#152b42;font-weight:normal;text-anchor:middle">GND</text>
+<text x="75" y="1100" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:start">GND da FPGA: JP1-30 (ou JP1-12).</text>
+<text x="75" y="1140" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">Não conecte o sinal de 3,3 V sem R1, R2 e C1.</text>
+<polygon points="760.0,818.0 710.0,818.0 710.0,822.0 760.0,822.0" fill="#28465b"/>
+<polygon points="708.0,820.0 708.0,962.0 712.0,962.0 712.0,820.0" fill="#28465b"/>
+<polygon points="708.0,962.0 708.0,977.0 712.0,977.0 712.0,962.0" fill="#28465b"/>
+<polygon points="690.0,979.0 730.0,979.0 730.0,975.0 690.0,975.0" fill="#28465b"/>
+<polygon points="697.0,989.0 723.0,989.0 723.0,985.0 697.0,985.0" fill="#28465b"/>
+<polygon points="704.0,999.0 716.0,999.0 716.0,995.0 704.0,995.0" fill="#28465b"/>
+<text x="710" y="1026" style="font-family:Arial;font-size:19px;fill:#152b42;font-weight:normal;text-anchor:middle">GND</text>
+<text x="678" y="864" style="font-family:Arial;font-size:22px;fill:#152b42;font-weight:normal;text-anchor:end">4: terra</text>
+<polygon points="1140.0,622.0 1240.0,622.0 1240.0,618.0 1140.0,618.0" fill="#28465b"/>
+<polygon points="1240.0,622.0 1310.0,622.0 1310.0,618.0 1240.0,618.0" fill="#28465b"/>
+<polygon points="1308.0,595.0 1308.0,645.0 1312.0,645.0 1312.0,595.0" fill="#28465b"/>
+<polygon points="1328.0,595.0 1328.0,645.0 1332.0,645.0 1332.0,595.0" fill="#28465b"/>
+<polygon points="1330.0,622.0 1400.0,622.0 1400.0,618.0 1330.0,618.0" fill="#28465b"/>
+<text x="1320.0" y="572" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:middle">C6 • 10 µF</text>
+<text x="1291.0" y="591" style="font-family:Arial;font-size:25px;fill:#152b42;font-weight:normal;text-anchor:middle">+</text>
+<text x="1350.0" y="591" style="font-family:Arial;font-size:25px;fill:#152b42;font-weight:normal;text-anchor:middle">−</text>
+<polygon points="1400.0,622.0 1470.0,622.0 1470.0,618.0 1400.0,618.0" fill="#28465b"/>
+<polygon points="1468.0,620.0 1468.0,635.0 1472.0,635.0 1472.0,620.0" fill="#28465b"/>
+<polygon points="1450.0,637.0 1490.0,637.0 1490.0,633.0 1450.0,633.0" fill="#28465b"/>
+<polygon points="1457.0,647.0 1483.0,647.0 1483.0,643.0 1457.0,643.0" fill="#28465b"/>
+<polygon points="1464.0,657.0 1476.0,657.0 1476.0,653.0 1464.0,653.0" fill="#28465b"/>
+<text x="1470" y="684" style="font-family:Arial;font-size:19px;fill:#152b42;font-weight:normal;text-anchor:middle">GND</text>
+<text x="1160" y="665" style="font-family:Arial;font-size:21px;fill:#152b42;font-weight:normal;text-anchor:start">7: bypass</text>
+<text x="1160" y="761" style="font-family:Arial;font-size:22px;fill:#c43737;font-weight:normal;text-anchor:start">6: alimentação +5 V</text>
+<polygon points="1140.0,822.0 1280.0,822.0 1280.0,818.0 1140.0,818.0" fill="#aa7015"/>
+<polygon points="1280.0,822.0 1360.0,822.0 1360.0,818.0 1280.0,818.0" fill="#aa7015"/>
+<circle cx="1280" cy="820" r="6" style="fill:#aa7015"/>
+<polygon points="1360.0,822.0 1445.0,822.0 1445.0,818.0 1360.0,818.0" fill="#28465b"/>
+<polygon points="1443.0,795.0 1443.0,845.0 1447.0,845.0 1447.0,795.0" fill="#28465b"/>
+<polygon points="1463.0,795.0 1463.0,845.0 1467.0,845.0 1467.0,795.0" fill="#28465b"/>
+<polygon points="1465.0,822.0 1550.0,822.0 1550.0,818.0 1465.0,818.0" fill="#28465b"/>
+<text x="1455.0" y="772" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:middle">C2 • 220 µF</text>
+<text x="1426.0" y="791" style="font-family:Arial;font-size:25px;fill:#152b42;font-weight:normal;text-anchor:middle">+</text>
+<text x="1485.0" y="791" style="font-family:Arial;font-size:25px;fill:#152b42;font-weight:normal;text-anchor:middle">−</text>
+<polygon points="1550.0,822.0 1630.0,822.0 1630.0,818.0 1550.0,818.0" fill="#aa7015"/>
+<rect x="1630" y="790" width="220" height="70" rx="12" style="fill:#fff0d9;stroke:#aa7015;stroke-width:2"/>
+<text x="1740" y="834" style="font-family:Arial;font-size:26px;fill:#152b42;font-weight:bold;text-anchor:middle">Falante 8 Ω</text>
+<polygon points="1850.0,822.0 1900.0,822.0 1900.0,818.0 1850.0,818.0" fill="#28465b"/>
+<polygon points="1898.0,820.0 1898.0,963.0 1902.0,963.0 1902.0,820.0" fill="#28465b"/>
+<polygon points="1898.0,963.0 1898.0,978.0 1902.0,978.0 1902.0,963.0" fill="#28465b"/>
+<polygon points="1880.0,980.0 1920.0,980.0 1920.0,976.0 1880.0,976.0" fill="#28465b"/>
+<polygon points="1887.0,990.0 1913.0,990.0 1913.0,986.0 1887.0,986.0" fill="#28465b"/>
+<polygon points="1894.0,1000.0 1906.0,1000.0 1906.0,996.0 1894.0,996.0" fill="#28465b"/>
+<text x="1900" y="1027" style="font-family:Arial;font-size:19px;fill:#152b42;font-weight:normal;text-anchor:middle">GND</text>
+<text x="1160" y="865" style="font-family:Arial;font-size:22px;fill:#aa7015;font-weight:normal;text-anchor:start">5: saída</text>
+<polygon points="1278.0,820.0 1278.0,895.0 1282.0,895.0 1282.0,820.0" fill="#28465b"/>
+<polygon points="1278.0,895.0 1278.0,913.0 1282.0,913.0 1282.0,895.0" fill="#28465b"/>
+<rect x="1266" y="913" width="28" height="54" rx="3" style="fill:#f4e8ce;stroke:#28465b;stroke-width:2"/>
+<polygon points="1278.0,967.0 1278.0,985.0 1282.0,985.0 1282.0,967.0" fill="#28465b"/>
+<text x="1306" y="948.0" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">R3 • 10 Ω</text>
+<polygon points="1278.0,985.0 1278.0,1028.5 1282.0,1028.5 1282.0,985.0" fill="#28465b"/>
+<polygon points="1255.0,1030.5 1305.0,1030.5 1305.0,1026.5 1255.0,1026.5" fill="#28465b"/>
+<polygon points="1255.0,1048.5 1305.0,1048.5 1305.0,1044.5 1255.0,1044.5" fill="#28465b"/>
+<polygon points="1278.0,1046.5 1278.0,1090.0 1282.0,1090.0 1282.0,1046.5" fill="#28465b"/>
+<text x="1317" y="1045.5" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">C3 • 47 nF</text>
+<polygon points="1278.0,1090.0 1278.0,1105.0 1282.0,1105.0 1282.0,1090.0" fill="#28465b"/>
+<polygon points="1260.0,1107.0 1300.0,1107.0 1300.0,1103.0 1260.0,1103.0" fill="#28465b"/>
+<polygon points="1267.0,1117.0 1293.0,1117.0 1293.0,1113.0 1267.0,1113.0" fill="#28465b"/>
+<polygon points="1274.0,1127.0 1286.0,1127.0 1286.0,1123.0 1274.0,1123.0" fill="#28465b"/>
+<text x="1280" y="1154" style="font-family:Arial;font-size:19px;fill:#152b42;font-weight:normal;text-anchor:middle">GND</text>
+<text x="1510" y="1020" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">C2: positivo voltado ao pino 5.</text>
+<text x="1510" y="1062" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">C6: positivo voltado ao pino 7.</text>
+<text x="1510" y="1104" style="font-family:Arial;font-size:23px;fill:#152b42;font-weight:normal;text-anchor:start">C5: positivo voltado ao +5 V.</text>
+<rect x="40" y="1210" width="1920" height="290" rx="12" style="fill:#e4edf7;stroke:none;stroke-width:2"/>
+<text x="65" y="1254" style="font-family:Arial;font-size:29px;fill:#152b42;font-weight:bold;text-anchor:start">Como montar</text>
+<text x="65" y="1300" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:start">1. Confirme LM386N-1 (386). Coloque o CI atravessando o vão central da protoboard, com a meia-lua para cima.</text>
+<text x="65" y="1339" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:start">2. Todos os símbolos GND representam o MESMO barramento: fonte (−), FPGA, pinos 2/4 e retornos dos componentes.</text>
+<text x="65" y="1378" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:start">3. Não conecte os pinos 1 e 8. Use capacitores eletrolíticos de 16 V ou mais; C1, C3 e C4 são sem polaridade.</text>
+<text x="65" y="1417" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:start">4. Monte desligado. Não interligue +5 V com o GPIO ou o barramento 3,3 V da FPGA.</text>
+<text x="65" y="1456" style="font-family:Arial;font-size:24px;fill:#152b42;font-weight:normal;text-anchor:start">5. Após conferir as ligações, alimente e teste com SW1 = 1. Circuito proposto; ainda não validado em bancada.</text>
+<text x="50" y="1530" style="font-family:Arial;font-size:20px;fill:#152b42;font-weight:normal;text-anchor:start">Referência: Texas Instruments LM386, SNAS545D, ganho 20; divisor R1/R2 e C1 adaptam o sinal da FPGA.</text>
+</svg>
