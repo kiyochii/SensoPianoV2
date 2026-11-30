@@ -4,11 +4,11 @@
 
 São **12 LEDs de uma única cor**, um por tecla. No modo Livre acendem
 conforme as teclas pressionadas; no modo Aprender indicam a próxima nota.
-As saídas `piano_leds_n` usam GPIO_0 D12–D23 e são ativas em nível baixo.
+As saídas `piano_leds` usam GPIO_0 D12–D23 e são ativas em nível alto.
+No modo Livre, com as teclas soltas e SW1 desligada, as 12 saídas ficam em 0.
 A cor depende do LED instalado. Consulte a [pinagem](Quartus/PINAGEM.md) e a
-[montagem física](Quartus/MONTAGEM.md). O projeto pronto para restaurar está
-no [arquivo QAR](Entregas/SensoPiano_DE0_CV.qar), com as tabelas também em
-[PDF](Entregas/SensoPiano_pinagem_e_montagem.pdf).
+[montagem física](Quartus/MONTAGEM.md). Compile o [projeto Quartus](Quartus/SensoPiano_DE0_CV.qpf)
+para gerar o arquivo de programação com essa polaridade.
 
 ## ESP32 e webapp
 
@@ -129,7 +129,7 @@ Os executaveis de teste sao criados em diretorio temporario.
 Para uma instalacao portatil do Icarus, o script tambem aceita `IVERILOG` e
 `VVP` com os caminhos dos executaveis e `IVL_BASE` com o diretorio `lib/ivl`.
 
-Além das simulações, a versão atual foi compilada no Quartus Lite 20.1.1:
+A entrega de 17/11 foi compilada no Quartus Lite 20.1.1:
 timing interno de 50 MHz atendido e 42 atribuições de pinos conferidas.
 Consulte o [registro de compilação](docs/testes/compilacao-quartus-2026-11-17.md).
 A recepção com as placas e o adaptador reais ainda precisa de ensaio físico.

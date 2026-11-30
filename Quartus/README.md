@@ -12,20 +12,19 @@ O dispositivo selecionado e **5CEBA4F23C7**, correspondente a DE0-CV.
 - SW0: 0 = Livre; 1 = Aprender.
 - GPIO_0 D0–D11: teclas C, C#, D, D#, E, F, F#, G, G#, A, A#, B.
   Entradas ativas altas: use pull-down externo e contato para 3,3 V.
-- GPIO_0 D12–D23: 12 LEDs de uma única cor, um por tecla, ativos baixos.
+- GPIO_0 D12–D23: 12 LEDs de uma única cor, um por tecla, ativos em nível alto.
+  Cada saída fornece nível 1 para acender o LED e nível 0 para apagá-lo.
   No modo Livre indicam as teclas pressionadas; em Aprender indicam a nota guia.
 - GPIO_0 D24: `esp_txd` -> ESP32 GPIO16 (notas).
 - GPIO_0 D25: `pc_txd` -> ESP32 GPIO17 ou RX USB-UART (metricas).
 - GPIO_0 D26: audio 1-bit, para entrada de circuito de audio apropriado.
 - GPIO_1: livre; não é necessário para os LEDs de uma cor.
-- LEDR0–LEDR9: primeiras dez indicacoes de tecla, com polaridade
-  corrigida para os LEDs ativos altos da placa.
+- LEDR0–LEDR9: primeiras dez indicações, com a mesma polaridade dos LEDs externos.
 
 Esta pinagem externa e uma proposta; nao foi inferida da fiacao existente.
 Os pinos FPGA individuais estao em [PINAGEM.md](PINAGEM.md).
 As ligações de contatos, resistores, LEDs e UARTs estão na
-[tabela de montagem física](MONTAGEM.md). A versão para impressão está em
-[PDF](../Entregas/SensoPiano_pinagem_e_montagem.pdf), e a planilha em
+[tabela de montagem física](MONTAGEM.md). A planilha com a pinagem atual está em
 [CSV](../Entregas/SensoPiano_pinagem.csv).
 Use GND comum, resistores/drivers adequados aos LEDs e nao conecte
 alto-falante diretamente a um GPIO. Os pinos de alimentacao do conector
@@ -38,7 +37,7 @@ ficam internas, sem atribuicoes automaticas a pinos da placa.
 
 ## Compilar e criar o QAR
 
-O arquivo pronto está em [Entregas/SensoPiano_DE0_CV.qar](../Entregas/SensoPiano_DE0_CV.qar).
+O arquivo da entrega de 17/11, com LEDs externos ativos em nível baixo, está em [Entregas/SensoPiano_DE0_CV.qar](../Entregas/SensoPiano_DE0_CV.qar).
 Foi gerado pelo **Quartus Prime Lite 20.1.1 Build 720**, para a versão com
 LEDs de uma única cor e telemetria temporal.
 
@@ -58,10 +57,9 @@ A segunda linha gera `SensoPiano_DE0_CV.qar`. Pela interface, use
 **Project > Archive Project**. Para programar a placa, use o `.sof`
 gerado em `output_files/`, pelo Programmer/USB-Blaster.
 
-A compilação completa foi concluída com **0 erros**; o timing interno atende
+Na entrega de 17/11, a compilação completa foi concluída com **0 erros**; o timing interno atende
 **50 MHz**, com pior folga de setup de **+5,436 ns**. As 42 atribuições de
-pinos foram conferidas no relatório do Fitter. O `.sof` está em
-[Entregas/SensoPiano_DE0_CV.sof](../Entregas/SensoPiano_DE0_CV.sof).
+pinos foram conferidas no relatório do Fitter.
 Os [resultados e avisos de compilação](../docs/testes/compilacao-quartus-2026-11-17.md)
 detalham a validação. Não houve gravação nem ensaio físico nesta execução.
 As exceções SDC cobrem as interfaces assíncronas externas; a análise de tempo

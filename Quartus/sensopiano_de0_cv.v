@@ -6,7 +6,7 @@ module sensopiano_de0_cv (
     input wire SW1, // debug C4
     input wire [11:0] piano_keys,
     output wire [9:0] LEDR,
-    output wire [11:0] piano_leds_n,
+    output wire [11:0] piano_leds,
     output wire esp_txd,
     output wire pc_txd,
     output wire audio_pwm
@@ -61,13 +61,15 @@ module sensopiano_de0_cv (
             .button_in(piano_keys[i]), .button_out(filtered_keys[i])
         );
     end endgenerate
-    // LEDs da DE0-CV sao ativos altos; os externos preservam o top original.
-    assign LEDR = ~piano_leds_n[9:0];
+    // O nucleo fornece a mascara invertida. No JP1, 1 acende e 0 apaga.
+    wire [11:0] core_leds_n;
+    assign piano_leds = ~core_leds_n;
+    assign LEDR = piano_leds[9:0];
     top core (
         .clk(CLOCK_50), .rst(core_rst),
         .keys_raw(debug_on ? 12'h001 : filtered_keys),
         .mode_sel(debug_on ? 1'b0 : mode_sync[1]), .start(start & ~debug_on),
         .esp_txd(esp_txd), .pc_txd(pc_txd), .audio_pwm(core_audio),
-        .leds_out(piano_leds_n)
+        .leds_out(core_leds_n)
     );
 endmodule

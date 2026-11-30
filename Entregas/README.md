@@ -1,4 +1,8 @@
-# Entrega atual — 17/11/2026
+# Arquivos de entrega
+
+O QAR, o PDF e os relatórios de 17/11 documentam a versão com LEDs ativos em nível baixo.
+Para a montagem com LEDs ativos em nível alto, use o [arquivo de programação atualizado](SensoPiano_DE0_CV.sof) ou compile
+o [projeto Quartus atual](../Quartus/SensoPiano_DE0_CV.qpf).
 
 | Arquivo | Finalidade |
 | --- | --- |
@@ -15,5 +19,4 @@ instalar manualmente os fontes. O firmware do ESP32 é compilado separadamente
 em `ESP32/fw` deste repositório.
 
 O ZIP anterior e o planejamento em LaTeX são materiais anteriores a esta
-entrega; use o QAR acima para a versão atual com LEDs de uma cor e telemetria
-temporal. Consulte o [registro de validação](../docs/testes/compilacao-quartus-2026-11-17.md).
+entrega; o QAR acima corresponde à entrega de 17/11. Consulte o [registro de validação](../docs/testes/compilacao-quartus-2026-11-17.md).

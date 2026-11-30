@@ -26,7 +26,7 @@ podem usar GPIO16/17 para outra função e precisam de adaptação de pinagem.
 
 | Origem | Pino físico | Destino | Como ligar |
 | --- | --- | --- | --- |
-| DE0-CV JP1 / 3,3 V | 29 | Barramento positivo das teclas e LEDs | Alimenta somente os componentes discretos desta montagem |
+| DE0-CV JP1 / 3,3 V | 29 | Barramento positivo dos contatos das teclas | Alimenta somente os componentes discretos desta montagem |
 | DE0-CV JP1 / GND | 12 ou 30 | Barramento GND e GND do ESP32 | Referência comum obrigatória |
 | DE0-CV `esp_txd` / D24 | 27 | ESP32 GPIO16 | RX das notas legadas |
 | DE0-CV `pc_txd` / D25 | 28 | ESP32 GPIO17 | RX das métricas e eventos físicos com tempo |
@@ -73,10 +73,10 @@ contato: dois terminais do mesmo lado podem já estar ligados internamente.
 ## Um LED — repetir 12 vezes
 
 ```text
-3,3 V (JP1-29) ─── resistor 1 kΩ ─── ânodo LED ──>|── cátodo ─── piano_leds_n[i]
+piano_leds[i] ─── resistor 1 kΩ ─── ânodo LED ──>|── cátodo ─── GND
 ```
 
-O LED é comandado pela saída em nível baixo: **0 acende, 1 apaga**.
+A saída fornece **nível 1 para acender o LED e nível 0 para apagá-lo**.
 O resistor é individual para cada LED. A cor é definida pelo componente,
 sem canais RGB. Para o resistor de 1 kΩ, um LED com queda de 2,0 V conduz
 aproximadamente `(3,3 - 2,0) / 1000 = 1,3 mA`; confira a queda e o brilho
@@ -85,18 +85,18 @@ fitas e cargas maiores precisam de driver apropriado, não desta ligação diret
 
 | LED da tecla | Saída | GPIO_0 | Pino físico JP1 | Ligação |
 | --- | --- | --- | --- | --- |
-| C / Dó | `piano_leds_n[0]` | D12 | 15 | Cátodo no GPIO; ânodo ao resistor para 3,3 V |
-| C# / Dó♯ | `piano_leds_n[1]` | D13 | 16 | Igual |
-| D / Ré | `piano_leds_n[2]` | D14 | 17 | Igual |
-| D# / Ré♯ | `piano_leds_n[3]` | D15 | 18 | Igual |
-| E / Mi | `piano_leds_n[4]` | D16 | 19 | Igual |
-| F / Fá | `piano_leds_n[5]` | D17 | 20 | Igual |
-| F# / Fá♯ | `piano_leds_n[6]` | D18 | 21 | Igual |
-| G / Sol | `piano_leds_n[7]` | D19 | 22 | Igual |
-| G# / Sol♯ | `piano_leds_n[8]` | D20 | 23 | Igual |
-| A / Lá | `piano_leds_n[9]` | D21 | 24 | Igual |
-| A# / Lá♯ | `piano_leds_n[10]` | D22 | 25 | Igual |
-| B / Si | `piano_leds_n[11]` | D23 | 26 | Igual |
+| C / Dó | `piano_leds[0]` | D12 | 15 | GPIO ao resistor e ao ânodo do LED. Cátodo ao GND |
+| C# / Dó♯ | `piano_leds[1]` | D13 | 16 | Igual |
+| D / Ré | `piano_leds[2]` | D14 | 17 | Igual |
+| D# / Ré♯ | `piano_leds[3]` | D15 | 18 | Igual |
+| E / Mi | `piano_leds[4]` | D16 | 19 | Igual |
+| F / Fá | `piano_leds[5]` | D17 | 20 | Igual |
+| F# / Fá♯ | `piano_leds[6]` | D18 | 21 | Igual |
+| G / Sol | `piano_leds[7]` | D19 | 22 | Igual |
+| G# / Sol♯ | `piano_leds[8]` | D20 | 23 | Igual |
+| A / Lá | `piano_leds[9]` | D21 | 24 | Igual |
+| A# / Lá♯ | `piano_leds[10]` | D22 | 25 | Igual |
+| B / Si | `piano_leds[11]` | D23 | 26 | Igual |
 
 No modo Livre, cada LED acompanha sua tecla. No modo Aprender, acende o LED
 da nota guia; o erro mantém a nota esperada e o acerto avança a sequência.
